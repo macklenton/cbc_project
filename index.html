@@ -1,76 +1,591 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bookify</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-    />
-    <link rel="stylesheet" href="css/index.css" />
-  </head>
-  <body>
-    <main>
-      <header class="header">
-        <h1>BOOKIFY</h1>
-        <nav class="nav-links">
-          <a href="#home">Home</a>
-          <a href="#contact">Contact</a>
-          <a href="#About Us">About Us</a>
-        </nav>
-        <a href="order.html" class="shop-button">Shop</a>
-        <input type="checkbox" id="theme-toggle" />
 
-        <label for="theme-toggle" class="theme-toggle">
-          <i class="fa-sharp fa-solid fa-moon"></i>
-          Dark Mode
-        </label>
-      </header>
-      <section class="hero">
-        <h2>
-          Read More. <br />
-          <span>Learn More.</span> <br />
-          Become More.
-        </h2>
-        <p>
-          We make knowledge accessible wherever you are. <br />
-          Browse our collection of eBooks, find something that inspires you, and
-          start your next reading journey today.
-        </p>
-        <a href="order.html" class="start">Get Started</a>
-      </section>
-      <section class="About" id="About Us">
-        <h2>About Us</h2>
-        <p>
-          Welcome to Bookify, a digital space created for curious minds,
-          passionate readers, and lifelong learners. We believe that a great
-          book can inspire an idea, change a perspective, or open the door to a
-          new opportunity. Our store brings together a growing collection of
-          eBooks across different categories, including personal development,
-          business, technology, education, fiction, and lifestyle. Whether
-          you're looking to learn a new skill, find inspiration, or simply enjoy
-          a great story, we're here to make your next read easy to discover.
-          With instant digital access, you can explore and enjoy your favorite
-          books wherever you are—on your phone, tablet, or computer.
-        </p>
-      </section>
-      <section class="Links">
-        <footer>
-          <div class="social-links">
-            <a href="" aria-label="ShipBridge Facebook"
-              ><i class="fa-brands fa-square-facebook"></i
-            ></a>
-            <a href="" aria-label="ShipBridge Instagram"
-              ><i class="fa-brands fa-instagram"></i
-            ></a>
-          </div>
-        </footer>
-        <div id="contact">
-          <p>&copy;2026 Bookify. All rights reserved.</p>
-          <p>Contact: 0712 345 678</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="EduMart is your education supply partner. Shop CBC textbooks, secondary school books, laboratory apparatus and chemistry supplies.">
+
+    <title>EduMart | Learn, Equip, Excel</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="top-bar">
+        <div class="top-bar-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Fast & Reliable Delivery Across Kenya</span>
         </div>
-      </section>
+
+        <div class="top-bar-item quality">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Quality Products Guaranteed</span>
+        </div>
+
+        <div class="top-bar-contact">
+            <a href="mailto:support@edumart.co.ke">
+                <i class="fa-solid fa-envelope"></i>
+                support@edumart.co.ke
+            </a>
+
+            <a href="tel:+254700123456">
+                <i class="fa-solid fa-phone"></i>
+                +254 700 123 456
+            </a>
+        </div>
+    </div>
+
+
+    <header class="header">
+
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="logo-text">
+                <h1>EDU<span>MART</span></h1>
+                <p>Learn · Equip · Excel</p>
+            </div>
+        </a>
+
+
+        <!-- NAVIGATION -->
+        <nav class="nav-links">
+
+            <a href="index.html" class="active">Home</a>
+
+            <div class="nav-dropdown">
+                <a href="textbooks.html">
+                    Textbooks
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+                    <a href="primary-school.html">Primary School</a>
+                    <a href="textbooks.html#junior">Junior Secondary</a>
+                    <a href="textbooks.html#secondary">Secondary School</a>
+                </div>
+            </div>
+
+
+            <div class="nav-dropdown">
+                <a href="apparatus.html">
+                    Apparatus
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+                    <a href="apparatus.html#glassware">Glassware</a>
+                    <a href="apparatus.html#measuring">Measuring Equipment</a>
+                    <a href="apparatus.html#heating">Heating Equipment</a>
+                    <a href="apparatus.html#safety">Safety Equipment</a>
+                </div>
+            </div>
+
+
+            <a href="chemicals.html">Chemicals</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <form class="search-bar" action="order.html" method="GET">
+                <input
+                    type="search"
+                    name="search"
+                    placeholder="Search for books, apparatus..."
+                    aria-label="Search products"
+                >
+
+                <button type="submit" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+
+            <a href="account.html" class="header-icon" aria-label="My Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+
+            <a href="cart.html" class="header-icon cart-icon" aria-label="Shopping Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    YOUR EDUCATION SUPPLY PARTNER
+                </span>
+
+                <h2>
+                    Everything You Need
+                    <br>
+                    to <span>Learn and Grow.</span>
+                </h2>
+
+                <p>
+                    Shop quality CBC textbooks, laboratory equipment
+                    and chemistry supplies all in one place.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="order.html" class="btn btn-primary">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Shop Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#categories" class="btn btn-outline">
+                        <i class="fa-solid fa-border-all"></i>
+                        Explore Products
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP BY CATEGORY -->
+        <section class="categories section-container" id="categories">
+
+            <div class="section-heading">
+
+                <div class="heading-title">
+                    <span class="heading-line"></span>
+                    <h2>Shop by Category</h2>
+                </div>
+
+                <a href="order.html" class="view-all">
+                    View All Categories
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <!-- TEXTBOOKS -->
+                <a href="textbooks.html" class="category-card">
+
+                    <div class="category-image">
+                        <img
+                            src="images/txtbook1.jpg"
+                            alt="Collection of school textbooks"
+                        >
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Textbooks</h3>
+                        <p>Grade 1 – Form 4</p>
+                    </div>
+
+                    <span class="category-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- APPARATUS -->
+                <a href="apparatus.html" class="category-card">
+
+                    <div class="category-image">
+                        <img
+                            src="images/labapparatus.jpg"
+                            alt="Laboratory apparatus and glassware"
+                        >
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Laboratory Apparatus</h3>
+                        <p>Quality Equipment</p>
+                    </div>
+
+                    <span class="category-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- CHEMICALS -->
+                <a href="chemicals.html" class="category-card">
+
+                    <div class="category-image">
+                        <img
+                            src="images/chemicals.jpg"
+                            alt="Chemistry laboratory reagents"
+                        >
+                    </div>
+
+                    <div class="category-info">
+                        <h3>Chemicals</h3>
+                        <p>Laboratory Reagents</p>
+                    </div>
+
+                    <span class="category-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- SCHOOL SUPPLIES -->
+                <a href="order.html" class="category-card">
+
+                    <div class="category-image">
+                        <img
+                            src="images/schoolsupplies.jpg"
+                            alt="School stationery and learning supplies"
+                        >
+                    </div>
+
+                    <div class="category-info">
+                        <h3>School Supplies</h3>
+                        <p>Learning Essentials</p>
+                    </div>
+
+                    <span class="category-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="featured-products section-container" id="featured-products">
+
+            <div class="section-heading">
+
+                <div class="heading-title">
+                    <span class="heading-line"></span>
+                    <h2>Featured Products</h2>
+                </div>
+
+                <a href="order.html" class="view-all gold-link">
+                    View All Products
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="product-grid">
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/Grade1 Maths.jpg"
+                            alt="Mathematics textbook"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Mathematics Textbook</h3>
+                        <p class="product-subtitle">Grade 5</p>
+
+                        <p class="product-price">KES 850</p>
+
+                        <a href="order.html" class="add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/Grade4 Scie.jpg"
+                            alt="Science textbook"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Science Textbook</h3>
+                        <p class="product-subtitle">Grade 7</p>
+
+                        <p class="product-price">KES 900</p>
+
+                        <a href="order.html" class="add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/beaker.jpg"
+                            alt="Laboratory glass beaker"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Glass Beaker</h3>
+                        <p class="product-subtitle">250ml · Laboratory</p>
+
+                        <p class="product-price">KES 450</p>
+
+                        <a href="order.html" class="add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/HCL.jpg"
+                            alt="Hydrochloric acid laboratory reagent"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Hydrochloric Acid</h3>
+                        <p class="product-subtitle">HCl · 1M</p>
+
+                        <p class="product-price">KES 1,200</p>
+
+                        <a href="order.html" class="add-to-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="benefits">
+
+            <div class="benefit-item">
+                <i class="fa-solid fa-certificate"></i>
+
+                <div>
+                    <h3>Trusted Quality</h3>
+                    <p>Products you can rely on</p>
+                </div>
+            </div>
+
+
+            <div class="benefit-item">
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+                    <h3>Fast Delivery</h3>
+                    <p>Across Kenya</p>
+                </div>
+            </div>
+
+
+            <div class="benefit-item">
+                <i class="fa-solid fa-lock"></i>
+
+                <div>
+                    <h3>Secure Payments</h3>
+                    <p>Shop with confidence</p>
+                </div>
+            </div>
+
+
+            <div class="benefit-item">
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <h3>Dedicated Support</h3>
+                    <p>We're here to help</p>
+                </div>
+            </div>
+
+        </section>
+
     </main>
-  </body>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-container">
+
+            <!-- ABOUT -->
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    EDU<span>MART</span>
+                </a>
+
+                <p>
+                    EduMart is your trusted partner for educational
+                    resources and laboratory supplies. We make it easier
+                    for students, parents, teachers and institutions to
+                    access quality textbooks, science equipment and
+                    chemistry supplies in one convenient place.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="order.html">Shop Products</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+            <div class="footer-links">
+
+                <h3>Our Categories</h3>
+
+                <a href="textbooks.html">School Textbooks</a>
+                <a href="apparatus.html">Laboratory Apparatus</a>
+                <a href="chemicals.html">Chemistry Chemicals</a>
+                <a href="order.html">School Supplies</a>
+
+            </div>
+
+
+            <!-- CUSTOMER SUPPORT -->
+            <div class="footer-contact">
+
+                <h3>Get in Touch</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Serving customers across Kenya
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+254700123456">+254 700 123 456</a>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:support@edumart.co.ke">
+                        support@edumart.co.ke
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EduMart. All Rights Reserved.
+            </p>
+
+            <p>
+                Learn. Equip. Excel.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
 </html>
