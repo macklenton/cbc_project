@@ -1,546 +1,1017 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop school supplies at EduMart. Find textbooks, stationery, teaching materials, art supplies, sports equipment and more.">
+    <title>School Supplies | EduMart</title>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/primarySchool.css">
+    <link rel="stylesheet" href="css/order.css">
 
-    <title>Bookify</title>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
 
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-    />
+<body>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/order.css" />
-  </head>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Quality Educational Supplies for Every Learner</p>
+        <div class="top-bar-right">
+            <span><i class="fas fa-phone"></i> +254 700 000 000</span>
+            <span><i class="fas fa-envelope"></i> info@edumart.co.ke</span>
+        </div>
+    </div>
 
-  <body>
-    <!--FILTER CONTROLS-->
-
-    <input type="radio" name="grade-filter" id="all-books" checked />
-    <input type="radio" name="grade-filter" id="grade-1" />
-    <input type="radio" name="grade-filter" id="grade-2" />
-    <input type="radio" name="grade-filter" id="grade-3" />
-    <input type="radio" name="grade-filter" id="grade-4" />
-    <input type="radio" name="grade-filter" id="grade-5" />
-    <input type="radio" name="grade-filter" id="grade-6" />
-
-    <!-- =========================
-       HEADER
-  ========================== -->
-
+    <!-- HEADER -->
     <header class="header">
-      <h1>BOOKIFY</h1>
-      <nav>
-        <!-- Cart -->
-        <button id="cart-button" type="button">
-          <i class="fa-solid fa-cart-shopping"></i>
-        </button>
 
-        <span id="Cart-count">0</span>
-        <!-- Home -->
-        <a href="index.html">Back Home</a>
-      </nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
 
-      <!-- Dark Mode -->
-      <input type="checkbox" id="theme-toggle" />
+            <div class="logo-text">
+                <h1>EDU<span>MART</span></h1>
+                <p>Learn • Equip • Excel</p>
+            </div>
+        </a>
 
-      <label for="theme-toggle" class="theme-toggle">
-        <i class="fa-solid fa-moon"></i>
 
-        Dark Mode
-      </label>
+        <!-- NAVIGATION -->
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <div class="nav-dropdown">
+                <a href="primary-school.html" class="active">
+                    Textbooks
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+                    <a href="primary-school.html">Primary School (Grade 1–6)</a>
+                    <a href="junior-school.html">Junior School (Grade 7–9)</a>
+                    <a href="secondary-school.html">Secondary School (Form 1–4)</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <a href="apparatus.html">
+                    Apparatus
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="apparatus.html">Laboratory Apparatus</a>
+                </div>
+            </div>
+             <div class="nav-dropdown">
+                <a href="#" class="nav-drop-link active">
+                    School Supplies <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="order.html">All School Supplies</a>
+                    <a href="#stationery">Stationery</a>
+                    <a href="#teaching-materials">Teaching Materials</a>
+                    <a href="#art-supplies">Art Supplies</a>
+                    <a href="#sports">Sports Equipment</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown">
+                <a href="chemical.html">
+                    Chemicals
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="chemical.html">Laboratory Chemicals</a>
+                </div>
+            </div>
+
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+
+        </nav>
+
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <form class="search-bar">
+                <input
+                    type="search"
+                    placeholder="Search textbooks..."
+                    aria-label="Search textbooks"
+                >
+
+                <button type="button" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+            <a href="account.html" class="header-icon" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="cart.html" class="header-icon" aria-label="Shopping cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+
     </header>
-    <main>
-      <!-- HERO -->
 
-      <section class="hero">
-        <h2>Find Your Next Great Read</h2>
 
-        <p>
-          Explore educational books for CBC pupils, personal development books,
-          and inspiring reads for everyone.
-        </p>
-      </section>
-
-      <!-- =========================
-         CATEGORY FILTER
-    ========================== -->
-
-      <section class="shop-controls">
-        <h2>Browse Books</h2>
-
-        <div class="filter-buttons">
-          <label for="all-books"> All Books </label>
-
-          <label for="grade-1"> Grade 1 </label>
-
-          <label for="grade-2"> Grade 2 </label>
-
-          <label for="grade-3"> Grade 3 </label>
-
-          <label for="grade-4"> Grade 4 </label>
-
-          <label for="grade-5"> Grade 5 </label>
-
-          <label for="grade-6"> Grade 6 </label>
+    <!-- HERO SECTION -->
+    <section class="school-hero supplies-hero">
+        <div class="hero-content">
+            <span class="hero-tag">EVERYTHING FOR LEARNING</span>
+            <h1>School Supplies</h1>
+            <p>
+                Equip learners, teachers and schools with quality educational
+                materials, stationery and essential school supplies.
+            </p>
+            <a href="#shop-supplies" class="hero-btn">
+                Explore Supplies <i class="fas fa-arrow-right"></i>
+            </a>
         </div>
-      </section>
+    </section>
 
-      <!-- =========================
-         GRADE 1
-    ========================== -->
 
-      <section class="book-section grade-1-books">
-        <h2>Grade 1 Books</h2>
-
-        <div class="book-grid">
-          <!-- Grade 1 English -->
-
-          <article class="book-card">
-            <img src="images/Grade 1 Eng.jpg" alt="English Grade 1 book" />
-
-            <div class="book-info">
-              <h3>Grade 1 English</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC English learning material for Grade 1 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Grade 1 CRE -->
-
-          <article class="book-card">
-            <img src="images/Grade1 CRE.jpg" alt="CRE Grade 1 book" />
-
-            <div class="book-info">
-              <h3>Grade 1 CRE</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC CRE learning material for Grade 1 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Grade 1 Mathematics -->
-
-          <article class="book-card">
-            <img
-              src="images/Grade1 Maths.jpg"
-              alt="Mathematics Grade 1 book"
-            />
-
-            <div class="book-info">
-              <h3>Grade 1 Mathematics</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Mathematics learning material for Grade 1 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Grade 1 Kiswahili -->
-
-          <article class="book-card">
-            <img src="images/Grade1 Kisw.jpg" alt="Kiswahili Grade 1 book" />
-
-            <div class="book-info">
-              <h3>Grade 1 Kiswahili</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Kiswahili learning material for Grade 1 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
+    <!-- PAGE INTRO -->
+    <section class="page-intro">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>School Supplies</span>
         </div>
-      </section>
 
-      <!-- =========================
-         GRADE 2
-    ========================== -->
-
-      <section class="book-section grade-2-books">
-        <h2>Grade 2 Books</h2>
-
-        <div class="book-grid">
-          <article class="book-card">
-            <img src="images/Grade2 CRE.jpg" alt="CRE Grade 2 book" />
-
-            <div class="book-info">
-              <h3>Grade 2 CRE</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC CRE learning material for Grade 2 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
+        <div class="intro-content">
+            <div>
+                <span class="section-label">EDUMART CATALOGUE</span>
+                <h2>Everything Your School Needs</h2>
+                <p>
+                    Discover a wide range of school essentials, from everyday
+                    stationery to teaching resources, creative materials and
+                    sports equipment.
+                </p>
             </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade2 Eng.jpg" alt="English Grade 2 book" />
-
-            <div class="book-info">
-              <h3>Grade 2 English</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC English learning material for Grade 2 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade2 Kisw.jpg" alt="Kiswahili Grade 2 book" />
-
-            <div class="book-info">
-              <h3>Grade 2 Kiswahili</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Kiswahili learning material for Grade 2 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade2 Math.jpg" alt="Mathematics Grade 2 book" />
-
-            <div class="book-info">
-              <h3>Grade 2 Mathematics</h3>
-
-              <div class="rating">★★★★★</div>
-
-              <p>CBC Mathematics learning material for Grade 2 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade2 Scie.jpg" alt="Science Grade 2 book" />
-
-            <div class="book-info">
-              <h3>Grade 2 Science</h3>
-
-              <div class="rating">★★★★★</div>
-
-              <p>CBC Science learning material for Grade 2 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
         </div>
-      </section>
+    </section>
 
-      <!-- =========================
-         GRADE 3
-    ========================== -->
 
-      <section class="book-section grade-3-books">
-        <h2>Grade 3 Books</h2>
-
-        <div class="book-grid">
-          <article class="book-card">
-            <img src="images/Grade3 Eng.jpg" alt="English Grade 3 book" />
-
-            <div class="book-info">
-              <h3>Grade 3 English</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC English learning material for Grade 3 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade3 Math.jpg" alt="Mathematics Grade 3 book" />
-
-            <div class="book-info">
-              <h3>Grade 3 Mathematics</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Mathematics learning material for Grade 3 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
+    <!-- CATEGORY QUICK LINKS -->
+    <section class="supply-categories">
+        <div class="section-heading">
+            <span class="section-label">SHOP BY CATEGORY</span>
+            <h2>Explore Our School Supplies</h2>
+            <p>Find the right learning and teaching essentials in one place.</p>
         </div>
-      </section>
 
-      <!-- =========================
-         GRADE 4
-    ========================== -->
+        <div class="category-grid">
+            <a href="#stationery" class="category-card">
+                <div class="category-icon"><i class="fas fa-pen-ruler"></i></div>
+                <h3>Stationery</h3>
+                <span>Writing and drawing essentials</span>
+            </a>
 
-      <section class="book-section grade-4-books">
-        <h2>Grade 4 Books</h2>
+            <a href="#mathematics" class="category-card">
+                <div class="category-icon"><i class="fas fa-calculator"></i></div>
+                <h3>Mathematics</h3>
+                <span>Maths learning materials</span>
+            </a>
 
-        <div class="book-grid">
-          <article class="book-card">
-            <img src="images/Grade4 Math.jpg" alt="Mathematics Grade 4 book" />
+            <a href="#teaching-materials" class="category-card">
+                <div class="category-icon"><i class="fas fa-chalkboard"></i></div>
+                <h3>Teaching Materials</h3>
+                <span>Resources for educators</span>
+            </a>
 
-            <div class="book-info">
-              <h3>Grade 4 Mathematics</h3>
+            <a href="#art-supplies" class="category-card">
+                <div class="category-icon"><i class="fas fa-palette"></i></div>
+                <h3>Art Supplies</h3>
+                <span>Creative learning tools</span>
+            </a>
 
-              <div class="rating">★★★★★</div>
+            <a href="#sports" class="category-card">
+                <div class="category-icon"><i class="fas fa-futbol"></i></div>
+                <h3>Sports</h3>
+                <span>Physical education equipment</span>
+            </a>
 
-              <p>CBC Mathematics learning material for Grade 4 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade4 Scie.jpg" alt="Science Grade 4 book" />
-
-            <div class="book-info">
-              <h3>Grade 4 Science</h3>
-
-              <div class="rating">★★★★★</div>
-
-              <p>CBC Science learning material for Grade 4 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img
-              src="images/Grade4 SS.jpg"
-              alt="Social Studies Grade 4 book"
-            />
-
-            <div class="book-info">
-              <h3>Grade 4 Social Studies</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Social Studies learning material for Grade 4 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
+            <a href="#school-bags" class="category-card">
+                <div class="category-icon"><i class="fas fa-backpack"></i></div>
+                <h3>School Bags</h3>
+                <span>Bags and lunch accessories</span>
+            </a>
         </div>
-      </section>
+    </section>
 
-      <!-- =========================
-         GRADE 5
-    ========================== -->
 
-      <section class="book-section grade-5-books">
-        <h2>Grade 5 Books</h2>
+    <!-- SHOP LAYOUT -->
+    <main class="shop-layout" id="shop-supplies">
 
-        <div class="book-grid">
-          <article class="book-card">
-            <img src="images/Grade5 Eng.jpg" alt="English Grade 5 book" />
-
-            <div class="book-info">
-              <h3>Grade 5 English</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC English learning material for Grade 5 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
+        <!-- FILTER SIDEBAR -->
+        <aside class="filter-sidebar">
+            <div class="filter-heading">
+                <h3><i class="fas fa-sliders-h"></i> Filters</h3>
+                <a href="#">Clear All</a>
             </div>
-          </article>
 
-          <article class="book-card">
-            <img src="images/Grade5 Math.jpg" alt="Mathematics Grade 5 book" />
+            <div class="filter-group">
+                <h4>Product Category <i class="fas fa-chevron-up"></i></h4>
 
-            <div class="book-info">
-              <h3>Grade 5 Mathematics</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Mathematics learning material for Grade 5 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
+                <label><input type="checkbox"> Stationery</label>
+                <label><input type="checkbox"> Mathematics Materials</label>
+                <label><input type="checkbox"> Teaching Materials</label>
+                <label><input type="checkbox"> Art & Craft</label>
+                <label><input type="checkbox"> Sports Equipment</label>
+                <label><input type="checkbox"> School Bags</label>
+                <label><input type="checkbox"> School Uniforms</label>
+                <label><input type="checkbox"> Office Supplies</label>
             </div>
-          </article>
 
-          <article class="book-card">
-            <img src="images/Grade5 Kisw.jpg" alt="Kiswahili Grade 5 book" />
+            <div class="filter-group">
+                <h4>School Level <i class="fas fa-chevron-up"></i></h4>
 
-            <div class="book-info">
-              <h3>Grade 5 Kiswahili</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Kiswahili learning material for Grade 5 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
+                <label><input type="checkbox"> Pre-Primary</label>
+                <label><input type="checkbox"> Primary School</label>
+                <label><input type="checkbox"> Junior School</label>
+                <label><input type="checkbox"> Senior School</label>
+                <label><input type="checkbox"> Secondary School</label>
+                <label><input type="checkbox"> College & University</label>
             </div>
-          </article>
+
+            <div class="filter-group">
+                <h4>Price Range <i class="fas fa-chevron-up"></i></h4>
+
+                <label><input type="checkbox"> Under KSh 500</label>
+                <label><input type="checkbox"> KSh 500 – 1,000</label>
+                <label><input type="checkbox"> KSh 1,000 – 3,000</label>
+                <label><input type="checkbox"> KSh 3,000 – 5,000</label>
+                <label><input type="checkbox"> Above KSh 5,000</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Availability <i class="fas fa-chevron-up"></i></h4>
+
+                <label><input type="checkbox"> In Stock</label>
+                <label><input type="checkbox"> Available to Order</label>
+            </div>
+
+            <div class="sidebar-help">
+                <i class="fas fa-headset"></i>
+                <h4>Need Help?</h4>
+                <p>Looking for supplies in bulk? Contact our team for assistance.</p>
+                <a href="index.html#contact">Contact Us</a>
+            </div>
+        </aside>
+
+
+        <!-- PRODUCTS AREA -->
+        <div class="products-area">
+
+            <div class="products-toolbar">
+                <div>
+                    <h2>All School Supplies</h2>
+                    <p>Explore our educational products and school essentials.</p>
+                </div>
+
+                <div class="toolbar-actions">
+                    <select aria-label="Sort products">
+                        <option>Sort By: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Name: A to Z</option>
+                    </select>
+
+                    <button type="button" class="view-btn active" aria-label="Grid view">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button type="button" class="view-btn" aria-label="List view">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- STATIONERY -->
+            <section class="grade-section" id="stationery">
+                <div class="grade-heading">
+                    <div>
+                        <h2>Stationery & Writing Supplies</h2>
+                        <p>Everyday essentials for learners and teachers.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <span class="product-badge">Popular</span>
+                            <img src="images/ballpoint-pens.jpg" alt="Assorted ballpoint pens">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>Ballpoint Pens Pack</h3>
+                            <p class="product-description">Blue, black and red writing pens.</p>
+                            <div class="product-rating">★★★★★ <span>(12)</span></div>
+                            <div class="book-bottom">
+                                <strong>KSh 250</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/graphite-pencils.jpg" alt="Graphite pencils">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>HB Graphite Pencils</h3>
+                            <p class="product-description">Pack of 12 school writing pencils.</p>
+                            <div class="product-rating">★★★★★ <span>(8)</span></div>
+                            <div class="book-bottom">
+                                <strong>KSh 180</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/geometry-set.jpg" alt="Student geometry set">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Mathematics</span>
+                            <h3>Student Geometry Set</h3>
+                            <p class="product-description">Compass, ruler, protractor and set squares.</p>
+                            <div class="product-rating">★★★★★ <span>(15)</span></div>
+                            <div class="book-bottom">
+                                <strong>KSh 350</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/exercise-books.jpg" alt="Exercise books">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>Exercise Books</h3>
+                            <p class="product-description">Ruled school notebooks for everyday use.</p>
+                            <div class="product-rating">★★★★☆ <span>(10)</span></div>
+                            <div class="book-bottom">
+                                <strong>KSh 500</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/erasers.jpg" alt="School erasers">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>Rubber Erasers</h3>
+                            <p class="product-description">Soft erasers for clean pencil corrections.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 100</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/highlighters.jpg" alt="Colourful highlighter pens">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>Highlighter Set</h3>
+                            <p class="product-description">Bright colours for notes and revision.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 300</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/marker-pens.jpg" alt="Whiteboard marker pens">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Classroom Supplies</span>
+                            <h3>Whiteboard Markers</h3>
+                            <p class="product-description">Assorted colours for classroom boards.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 400</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/pencil-sharpener.jpg" alt="Pencil sharpeners">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Writing Supplies</span>
+                            <h3>Pencil Sharpeners</h3>
+                            <p class="product-description">Manual sharpeners for school pencils.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 120</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- MATHEMATICS -->
+            <section class="grade-section" id="mathematics">
+                <div class="grade-heading">
+                    <div>
+                        <h2>Mathematics & Learning Tools</h2>
+                        <p>Practical materials that make learning easier.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/calculator.jpg" alt="Scientific calculator">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Mathematics</span>
+                            <h3>Scientific Calculator</h3>
+                            <p class="product-description">Scientific calculator for advanced calculations.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 1,200</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/abacus.jpg" alt="Wooden counting abacus">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Early Learning</span>
+                            <h3>Wooden Abacus</h3>
+                            <p class="product-description">Counting and number-learning aid.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 650</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/fraction-circles.jpg" alt="Fraction learning circles">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Mathematics</span>
+                            <h3>Fraction Learning Set</h3>
+                            <p class="product-description">Visual fraction teaching materials.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 850</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/place-value-chart.jpg" alt="Place value learning chart">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Mathematics</span>
+                            <h3>Place Value Chart</h3>
+                            <p class="product-description">Number charts for classroom teaching.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 450</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- TEACHING MATERIALS -->
+            <section class="grade-section" id="teaching-materials">
+                <div class="grade-heading">
+                    <div>
+                        <h2>Teaching & Classroom Materials</h2>
+                        <p>Useful teaching aids for interactive lessons.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/educational-charts.jpg" alt="Educational wall charts">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Teaching Aids</span>
+                            <h3>Educational Wall Charts</h3>
+                            <p class="product-description">Colourful classroom learning charts.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 350</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/world-map.jpg" alt="World map educational poster">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Teaching Aids</span>
+                            <h3>World Map</h3>
+                            <p class="product-description">Geography map for classroom use.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 700</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/alphabet-cards.jpg" alt="Alphabet flashcards">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Early Learning</span>
+                            <h3>Alphabet Flashcards</h3>
+                            <p class="product-description">Letters and picture learning cards.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 300</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/teaching-board.jpg" alt="Classroom teaching board">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Classroom Supplies</span>
+                            <h3>Whiteboard</h3>
+                            <p class="product-description">Classroom writing and teaching board.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 2,500</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- ART AND CRAFT -->
+            <section class="grade-section" id="art-supplies">
+                <div class="grade-heading">
+                    <div>
+                        <h2>Art & Creative Supplies</h2>
+                        <p>Encourage creativity, imagination and practical skills.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/watercolour-paints.jpg" alt="Watercolour paint set">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Painting</span>
+                            <h3>Watercolour Paint Set</h3>
+                            <p class="product-description">Assorted colours for creative projects.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 450</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/crayons.jpg" alt="Colour crayons">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Drawing</span>
+                            <h3>Colour Crayons</h3>
+                            <p class="product-description">Colouring crayons for young learners.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 250</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/paint-brushes.jpg" alt="Paint brushes">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Painting</span>
+                            <h3>Paint Brushes Set</h3>
+                            <p class="product-description">Different brush sizes for art activities.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 350</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/drawing-paper.jpg" alt="Drawing paper">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Drawing</span>
+                            <h3>Drawing Paper Pack</h3>
+                            <p class="product-description">Paper for sketching and artwork.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 300</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- SPORTS -->
+            <section class="grade-section" id="sports">
+                <div class="grade-heading">
+                    <div>
+                        <h2>Sports & Physical Education</h2>
+                        <p>Equipment for games, fitness and school activities.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/football.jpg" alt="School football">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Sports Equipment</span>
+                            <h3>Football</h3>
+                            <p class="product-description">Football for school games and training.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 1,500</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/basketball.jpg" alt="Basketball">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Sports Equipment</span>
+                            <h3>Basketball</h3>
+                            <p class="product-description">Durable ball for school basketball games.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 1,800</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/skipping-rope.jpg" alt="Skipping rope">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Fitness</span>
+                            <h3>Skipping Rope</h3>
+                            <p class="product-description">Exercise rope for physical education.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 250</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/sports-cones.jpg" alt="Training cones">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Training Equipment</span>
+                            <h3>Sports Training Cones</h3>
+                            <p class="product-description">Cones for drills and field activities.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 600</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- SCHOOL BAGS -->
+            <section class="grade-section" id="school-bags">
+                <div class="grade-heading">
+                    <div>
+                        <h2>School Bags & Accessories</h2>
+                        <p>Everyday carrying and lunch essentials for learners.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/school-backpack.jpg" alt="School backpack">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">School Bags</span>
+                            <h3>School Backpack</h3>
+                            <p class="product-description">Everyday backpack with multiple compartments.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 1,800</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/lunch-box.jpg" alt="School lunch box">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Lunch Accessories</span>
+                            <h3>Lunch Box</h3>
+                            <p class="product-description">Reusable lunch container for learners.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 650</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/water-bottle.jpg" alt="Reusable water bottle">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">School Accessories</span>
+                            <h3>Water Bottle</h3>
+                            <p class="product-description">Reusable drinking bottle for school.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 500</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/pencil-case.jpg" alt="School pencil case">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">School Accessories</span>
+                            <h3>Pencil Case</h3>
+                            <p class="product-description">Storage case for stationery items.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 400</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- SCHOOL AND OFFICE SUPPLIES -->
+            <section class="grade-section" id="office-supplies">
+                <div class="grade-heading">
+                    <div>
+                        <h2>School & Office Supplies</h2>
+                        <p>Administrative and classroom organisation essentials.</p>
+                    </div>
+                    <a href="#">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="book-grid">
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/printing-paper.jpg" alt="Printing paper ream">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Office Supplies</span>
+                            <h3>Printing Paper</h3>
+                            <p class="product-description">A4 printing and photocopying paper.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 650</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/lever-arch-files.jpg" alt="Lever arch files">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Office Supplies</span>
+                            <h3>Lever Arch Files</h3>
+                            <p class="product-description">Document storage and organisation files.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 350</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/stapler.jpg" alt="Office stapler">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Office Supplies</span>
+                            <h3>Office Stapler</h3>
+                            <p class="product-description">Stapler for classroom and office documents.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 450</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="images/manila-paper.jpg" alt="Manila paper sheets">
+                        </div>
+                        <div class="book-info">
+                            <span class="product-category">Classroom Supplies</span>
+                            <h3>Manila Paper</h3>
+                            <p class="product-description">Coloured sheets for school projects.</p>
+                            <div class="book-bottom">
+                                <strong>KSh 250</strong>
+                                <button type="button" class="add-cart">Add to Order <i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- RELATED CATALOGUES -->
+            <section class="related-catalogues">
+                <div>
+                    <span class="section-label">MORE FOR YOUR SCHOOL</span>
+                    <h2>Explore Our Specialised Supplies</h2>
+                    <p>Find additional equipment and materials in our dedicated catalogues.</p>
+                </div>
+
+                <div class="related-links">
+                    <a href="apparatus.html">
+                        <i class="fas fa-microscope"></i>
+                        <span>
+                            <strong>Laboratory Apparatus</strong>
+                            <small>Explore science equipment</small>
+                        </span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="chemicals.html">
+                        <i class="fas fa-flask"></i>
+                        <span>
+                            <strong>Laboratory Chemicals</strong>
+                            <small>Explore laboratory reagents</small>
+                        </span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </section>
+
         </div>
-      </section>
-
-      <!-- =========================
-         GRADE 6
-    ========================== -->
-
-      <section class="book-section grade-6-books">
-        <h2>Grade 6 Books</h2>
-
-        <div class="book-grid">
-          <article class="book-card">
-            <img src="images/Grade6 Eng.jpg" alt="English Grade 6 book" />
-
-            <div class="book-info">
-              <h3>Grade 6 English</h3>
-
-              <div class="rating">★★★★★</div>
-
-              <p>CBC English learning material for Grade 6 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade6 Kisw.jpg" alt="Kiswahili Grade 6 book" />
-
-            <div class="book-info">
-              <h3>Grade 6 Kiswahili</h3>
-
-              <div class="rating">★★★☆☆</div>
-
-              <p>CBC Kiswahili learning material for Grade 6 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 400</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade6 Math.png" alt="Mathematics Grade 6 book" />
-
-            <div class="book-info">
-              <h3>Grade 6 Mathematics</h3>
-
-              <div class="rating">★★★★☆</div>
-
-              <p>CBC Mathematics learning material for Grade 6 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 450</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card">
-            <img src="images/Grade6 Scie.jpg" alt="Science Grade 6 book" />
-
-            <div class="book-info">
-              <h3>Grade 6 Science</h3>
-
-              <div class="rating">★★★☆☆</div>
-
-              <p>CBC Science learning material for Grade 6 pupils.</p>
-
-              <div class="book-bottom">
-                <strong>Ksh 350</strong>
-
-                <button class="add-cart" type="button">Add to Cart</button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
     </main>
-  </body>
+
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+        <div class="benefit-item">
+            <i class="fas fa-box-open"></i>
+            <div>
+                <h4>Wide Product Selection</h4>
+                <p>School essentials in one place.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fas fa-award"></i>
+            <div>
+                <h4>Quality Products</h4>
+                <p>Supplies for everyday learning.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fas fa-truck"></i>
+            <div>
+                <h4>Convenient Ordering</h4>
+                <p>Order school supplies with ease.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fas fa-headset"></i>
+            <div>
+                <h4>Customer Support</h4>
+                <p>We're here to help you.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2>EDU<span>MART</span></h2>
+                <p>
+                    Your trusted destination for educational books,
+                    school supplies and laboratory equipment.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="primary-school.html">School Books</a>
+                <a href="school-supplies.html">School Supplies</a>
+                <a href="apparatus.html">Laboratory Apparatus</a>
+                <a href="chemicals.html">Laboratory Chemicals</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Support</h3>
+                <a href="index.html#contact">Contact Us</a>
+                <a href="#">Delivery Information</a>
+                <a href="#">Frequently Asked Questions</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fas fa-phone"></i> +254 700 000 000</p>
+                <p><i class="fas fa-envelope"></i> info@edumart.co.ke</p>
+                <p><i class="fas fa-location-dot"></i> Nairobi, Kenya</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 EduMart. All Rights Reserved.</p>
+            <p>Learn • Equip • Excel</p>
+        </div>
+    </footer>
+
+</body>
 </html>

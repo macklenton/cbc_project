@@ -57,7 +57,6 @@
 
     <header class="header">
 
-        <!-- LOGO -->
         <a href="index.html" class="logo">
             <div class="logo-icon">
                 <i class="fa-solid fa-graduation-cap"></i>
@@ -65,7 +64,7 @@
 
             <div class="logo-text">
                 <h1>EDU<span>MART</span></h1>
-                <p>Learn · Equip · Excel</p>
+                <p>Learn • Equip • Excel</p>
             </div>
         </a>
 
@@ -73,42 +72,55 @@
         <!-- NAVIGATION -->
         <nav class="nav-links">
 
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
 
             <div class="nav-dropdown">
-                <a href="textbooks.html">
+                <a href="primary-school.html" class="active">
                     Textbooks
                     <i class="fa-solid fa-chevron-down"></i>
                 </a>
 
                 <div class="dropdown-menu">
-                    <a href="primary-school.html">Primary School</a>
-                    <a href="textbooks.html#junior">Junior Secondary</a>
-                    <a href="textbooks.html#secondary">Secondary School</a>
+                    <a href="primary-school.html">Primary School (Grade 1–6)</a>
+                    <a href="junior-school.html">Junior School (Grade 7–9)</a>
+                    <a href="secondary-school.html">Secondary School (Form 1–4)</a>
                 </div>
             </div>
-
 
             <div class="nav-dropdown">
                 <a href="apparatus.html">
                     Apparatus
                     <i class="fa-solid fa-chevron-down"></i>
                 </a>
-
                 <div class="dropdown-menu">
-                    <a href="apparatus.html#glassware">Glassware</a>
-                    <a href="apparatus.html#measuring">Measuring Equipment</a>
-                    <a href="apparatus.html#heating">Heating Equipment</a>
-                    <a href="apparatus.html#safety">Safety Equipment</a>
+                    <a href="apparatus.html">Laboratory Apparatus</a>
+                </div>
+            </div>
+             <div class="nav-dropdown">
+                <a href="#" class="nav-drop-link active">
+                    School Supplies <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="order.html">All School Supplies</a>
+                    <a href="#stationery">Stationery</a>
+                    <a href="#teaching-materials">Teaching Materials</a>
+                    <a href="#art-supplies">Art Supplies</a>
+                    <a href="#sports">Sports Equipment</a>
                 </div>
             </div>
 
+            <div class="nav-dropdown">
+                <a href="chemical.html">
+                    Chemicals
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="chemical.html">Laboratory Chemicals</a>
+                </div>
+            </div>
 
-            <a href="chemicals.html">Chemicals</a>
-
-            <a href="about.html">About</a>
-
-            <a href="contact.html">Contact</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
 
         </nav>
 
@@ -116,26 +128,23 @@
         <!-- HEADER ACTIONS -->
         <div class="header-actions">
 
-            <form class="search-bar" action="order.html" method="GET">
+            <form class="search-bar">
                 <input
                     type="search"
-                    name="search"
-                    placeholder="Search for books, apparatus..."
-                    aria-label="Search products"
+                    placeholder="Search textbooks..."
+                    aria-label="Search textbooks"
                 >
 
-                <button type="submit" aria-label="Search">
+                <button type="button" aria-label="Search">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
             </form>
 
-
-            <a href="account.html" class="header-icon" aria-label="My Account">
+            <a href="account.html" class="header-icon" aria-label="Account">
                 <i class="fa-regular fa-user"></i>
             </a>
 
-
-            <a href="cart.html" class="header-icon cart-icon" aria-label="Shopping Cart">
+            <a href="cart.html" class="header-icon" aria-label="Shopping cart">
                 <i class="fa-solid fa-cart-shopping"></i>
                 <span class="cart-count">0</span>
             </a>
@@ -143,6 +152,7 @@
         </div>
 
     </header>
+
 
 
     <main>
@@ -209,7 +219,7 @@
             <div class="category-grid">
 
                 <!-- TEXTBOOKS -->
-                <a href="textbooks.html" class="category-card">
+                <a href="primary-school.html" class="category-card">
 
                     <div class="category-image">
                         <img
@@ -253,7 +263,7 @@
 
 
                 <!-- CHEMICALS -->
-                <a href="chemicals.html" class="category-card">
+                <a href="chemical.html" class="category-card">
 
                     <div class="category-image">
                         <img
@@ -537,9 +547,9 @@
 
                 <h3>Our Categories</h3>
 
-                <a href="textbooks.html">School Textbooks</a>
+                <a href="primary-school.html">School Textbooks</a>
                 <a href="apparatus.html">Laboratory Apparatus</a>
-                <a href="chemicals.html">Chemistry Chemicals</a>
+                <a href="chemical.html">Chemistry Chemicals</a>
                 <a href="order.html">School Supplies</a>
 
             </div>
